@@ -4,7 +4,7 @@ tools/registry.py
 
 PlayMCP 심사 요건
   - 모든 Tool에 annotations(readOnlyHint / destructiveHint / idempotentHint / openWorldHint) 명시
-  - 모든 Tool description에 서비스명 "홈 가드닝 MCP" 포함
+  - 모든 Tool description에 서비스명 "홈 가드닝 MCP" 포함 (문자열을 끊지 말 것)
 """
 
 from __future__ import annotations
@@ -33,7 +33,7 @@ from tools.schedule import (
 from tools.pots import recommend_pot_size, diagnose_pot_condition, manage_my_pots
 from tools.materials import search_garden_materials
 
-SERVICE_NAME = "홈 가드닝 MCP"
+SERVICE_NAME = "홈 가드닝 MCP · 그린핑거"
 
 # ── annotation 프리셋 ─────────────────────────────────────────────
 # 자체 DB 조회: 상태 변경 없음, 같은 입력 → 같은 결과, 외부 시스템 호출 없음
