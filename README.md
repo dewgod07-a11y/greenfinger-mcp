@@ -1,4 +1,4 @@
-# 🌱 그린핑거 MCP 서버
+# 🌱 홈 가드닝 MCP 서버
 
 > 식물 병해충 진단·식별 · 식물 추천 · 정원 레이아웃 설계 · 화분 관리 · 관리 일정·알림 · 원예 자재 안내
 > 카카오 PlayMCP 등록용 MCP 서버 (나무의사 MCP와 동일 구조 재사용)
@@ -81,8 +81,8 @@ python server.py
 ## ☁️ 클라우드 배포 (예시)
 
 ```bash
-docker build -t greenfinger-mcp .
-docker run -p 8000:8000 --env-file .env greenfinger-mcp
+docker build -t home-gardening-mcp .
+docker run -p 8000:8000 --env-file .env home-gardening-mcp
 ```
 
 ---

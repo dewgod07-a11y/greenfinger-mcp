@@ -7,7 +7,7 @@ tools/schedule.py
 카카오 캘린더/톡 일정 등록·발송은 PlayMCP 도구함에 함께 활성화된
 '카카오 톡캘린더 MCP'(KakaotalkCal-CreateEvent), '카카오톡 나와의채팅 MCP'
 (KakaotalkChat-MemoChat)를 AI가 이어서 호출하는 방식으로 동작합니다.
-그린핑거 MCP는 사용자 OAuth 토큰을 직접 보관하지 않으므로, 두 도구의
+홈 가드닝 MCP는 사용자 OAuth 토큰을 직접 보관하지 않으므로, 두 도구의
 파라미터 스키마에 맞춘 제안 값(calendar_event_suggestion / chat_message_suggestion)을
 반환해 AI가 바로 이어 호출할 수 있게 합니다.
 """
@@ -138,7 +138,7 @@ async def create_garden_schedule(
     end_time = _add_minutes(scheduled_time, 30)
     title = f"{emoji} [{care_type}] {plant_name}"[:50]
 
-    description = notes or f"그린핑거 MCP로 등록된 {plant_name} {care_type} 일정입니다."
+    description = notes or f"홈 가드닝 MCP로 등록된 {plant_name} {care_type} 일정입니다."
     if care_type == "물주기":
         description += "\n💡 고정 알림은 참고용입니다 — 흙 표면을 먼저 확인하고 마른 경우에만 물을 주세요."
         if auto_interval_used:
@@ -208,7 +208,7 @@ async def send_garden_reminder(
         full_message += f"\n\n📍 대상: {plant_info}"
     if next_care_date:
         full_message += f"\n📅 다음 관리 예정: {next_care_date}"
-    full_message += "\n\n- 그린핑거 MCP -"
+    full_message += "\n\n- 홈 가드닝 MCP -"
 
     # KakaotalkChat-MemoChat 의 message는 최대 200자
     if len(full_message) > 200:

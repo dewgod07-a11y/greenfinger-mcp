@@ -15,7 +15,7 @@ from tools.materials import search_garden_materials
 
 async def test_all():
     print("=" * 60)
-    print("🌱 그린핑거 MCP Tool 테스트 시작")
+    print("🌱 홈 가드닝 MCP Tool 테스트 시작")
     print("=" * 60)
 
     print("\n[Test 1] diagnose_plant_disease")
